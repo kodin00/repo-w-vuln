@@ -1,0 +1,19 @@
+{
+  "name": "repo-w-vuln",
+  "version": "1.0.0",
+  "description": "Small todo summary CLI with old dependencies on purpose, for testing upgrade tools",
+  "private": true,
+  "main": "src/summary.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "axios": "0.21.0",
+    "lodash": "4.17.15",
+    "minimist": "1.2.0"
+  }
+}

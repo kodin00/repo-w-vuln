@@ -1,0 +1,8 @@
+[
+  { "title": "Water the plants", "project": "home", "priority": 2, "done": false },
+  { "title": "Fix the kitchen lamp", "project": "home", "priority": 1, "done": false },
+  { "title": "Buy bread", "project": "home", "priority": 3, "done": true },
+  { "title": "Write release notes", "project": "work", "priority": 1, "done": false },
+  { "title": "Tidy the backlog", "project": "work", "priority": 3, "done": true },
+  { "title": "Return library books", "priority": 2, "done": false }
+]
